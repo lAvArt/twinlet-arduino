@@ -1,0 +1,41 @@
+#######################################
+# Syntax Coloring Map For Twinlet
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+TwinletClass	KEYWORD1
+TwinletArgs	KEYWORD1
+TwinletReply	KEYWORD1
+TwKind	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+beginWiFi	KEYWORD2
+loop	KEYWORD2
+metric	KEYWORD2
+command	KEYWORD2
+due	KEYWORD2
+set	KEYWORD2
+send	KEYWORD2
+getBool	KEYWORD2
+fail	KEYWORD2
+
+#######################################
+# Instances (KEYWORD2)
+#######################################
+
+Twinlet	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+TW_NUMBER	LITERAL1
+TW_BOOL	LITERAL1
+TW_STRING	LITERAL1
